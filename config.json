@@ -13,7 +13,7 @@
       "streamSettings": {
         "network": "ws",
         "security": "none",
-        "wsSettings": { "path": "tns243-pro" }
+        "wsSettings": { "path": "/tns243-pro" }
       }
     }
   ],
